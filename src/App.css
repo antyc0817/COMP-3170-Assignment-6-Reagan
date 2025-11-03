@@ -1,0 +1,147 @@
+#app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    background-color: lightblue;
+    padding: 20px;
+    border-bottom: 2px solid #000;
+    position: relative;
+}
+
+.view-toggle-button {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 2px solid #000;
+    background-color: #1a73e8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.view-toggle-button:hover {
+    transform: translateY(-50%) scale(1.05);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #3683b3;
+    margin-top: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 180px auto;
+    gap: 20px;
+    padding: 40px 30px; /* adds space from header and footer */
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px; /* adds additional spacing from the top */
+    padding-bottom: 10px; /* adds spacing from the bottom */
+}
+
+.books-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.add-button {
+    width: 180px;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 6px;
+    border: 2px solid #716d6d;
+    background-color: #f7f7f7;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 10px;
+}
+
+.app-content.blur {
+    filter: blur(4px);
+    pointer-events: none;
+}
+
+.update-button {
+    width: 70px;
+    height: 35px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1a73e8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+
+.delete-button {
+    width: 70px;
+    height: 35px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fb0000;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+
+.update-button:last-child,
+.delete-button:last-child {
+    margin-right: 0;
+}
+
+.update-button:hover,
+.delete-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.add-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.loans-view {
+    width: 100%;
+    padding: 20px;
+}
+
+.back-to-catalog-button {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back-to-catalog-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
